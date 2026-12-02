@@ -72,7 +72,7 @@
     "esbuild": "^0.27.0",
     "mqtt": "^5.14.1",
     "websocket-stream": "^5.5.2",
-    "zod": "^3.22.4"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",
